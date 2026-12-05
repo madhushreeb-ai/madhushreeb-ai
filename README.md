@@ -2,7 +2,7 @@
 
 **M.Tech student in Artificial Intelligence & Data Science** at Alliance University, Bengaluru, and an aspiring **AI/ML Engineer**.
 
-Before my M.Tech, I worked for a year as a **Business Analyst**, turning recruitment data into dashboards, MIS reports and insights for leadership. Now I'm building on that with machine learning and large language models.
+Before my M.Tech, I worked as a **Business Analyst** (Nov 2024 – Feb 2025), turning recruitment data into dashboards, MIS reports and insights for leadership. Now I'm building on that with machine learning and large language models.
 
 ### 🔭 What I'm learning
 - Machine learning and large language models (LLMs)
