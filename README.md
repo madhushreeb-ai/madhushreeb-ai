@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Madhushree 👋
 
-<!--
-**Madhu12346/Madhu12346** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.Tech student in Artificial Intelligence & Data Science** at Alliance University, Bengaluru, and an aspiring **AI/ML Engineer**.
 
-Here are some ideas to get you started:
+Before my M.Tech, I worked for a year as a **Business Analyst**, turning recruitment data into dashboards, MIS reports and insights for leadership. Now I'm building on that with machine learning and large language models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm learning
+- Machine learning and large language models (LLMs)
+- Intelligent decision support systems
+- High-performance computing (MPI + OpenMP)
+
+### 🛠️ Skills & tools
+- **Languages & ML:** Python · Pandas · Scikit-Learn · SQL
+- **AI:** Machine Learning · Large Language Models · Exploratory Data Analysis · Statistical Analysis
+- **Data & BI:** Power BI · Advanced Excel · Zoho Analytics · Data Visualization
+
+### 📂 Projects
+- **DNA-Based Intelligent Decision Support System** – disease risk prediction module of an AI system that also supports food and medication planning (M.Tech group project)
+- **Autism Spectrum Disorder – ML Analysis** – machine learning on heterogeneous datasets, 95% accuracy
+- **Hybrid MPI-OpenMP Image Processing** – parallel image processing and performance analysis
+
+### 🎯 Currently seeking
+Internships in **AI/ML, Data Science and Data Analytics**.
+
+### 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/madhushree2001/) · Madhushree42003@gmail.com
