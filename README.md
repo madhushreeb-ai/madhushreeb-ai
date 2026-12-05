@@ -17,10 +17,10 @@ Before my M.Tech, I worked for a year as a **Business Analyst**, turning recruit
 ### 📂 Projects
 - **DNA-Based Intelligent Decision Support System** – disease risk prediction module of an AI system that also supports food and medication planning (M.Tech group project)
 - **Autism Spectrum Disorder – ML Analysis** – machine learning on heterogeneous datasets, 95% accuracy
-- **Hybrid MPI-OpenMP Image Processing** – parallel image processing and performance analysis
+- **[Hybrid MPI-OpenMP Image Processing](https://github.com/madhushreeb-ai/hybrid-mpi-openmp-image-processing)** – parallel image processing and performance analysis
 
 ### 🎯 Currently seeking
 Internships in **AI/ML, Data Science and Data Analytics**.
 
 ### 📫 Connect with me
-[LinkedIn](https://www.linkedin.com/in/madhushree2001/) · Madhushree42003@gmail.com
+[Portfolio](https://madhushreeb-ai.github.io) · [LinkedIn](https://www.linkedin.com/in/madhushree2001/) · Madhushree42001@gmail.com
